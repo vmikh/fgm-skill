@@ -22,6 +22,8 @@ Read the project conventions and inspect the current reference. Check the compon
 - **Keep the canvas orderly.** Group related work, align rows, use consistent gaps, and leave room for labels. Check variant and page bounds after changes.
 
 - Reuse components and semantic tokens. Keep instances linked and preserve theme modes. Add a reusable part when the library has a genuine gap.
+- **Own layout in the main component.** Instances change content, state, swaps, and intended outer sizing. Keep internal padding, gaps, alignment, and text sizing in the main component. Model a genuine layout difference as an explicit option; do not patch it in each screen.
+- **Let text size itself.** Use Hug height and Hug or Fill width. Fixed text width needs a layout reason; fixed text height is an exceptional choice. Limit lines and apply ellipsis to constrain copy without freezing its height.
 - Default to Hug for the height of content and its wrappers. Use Fill when the parent allocates the space, a minimum height when the content may grow, and Fixed only for intentional bounds such as a viewport or icon. Check narrow and wide layouts with long labels, optional content, and relevant states.
 - Give equivalent rows, controls, and states the same spacing, typography, and alignment. Keep structure stable when content or state changes.
 - Bind typography, UI colors, and effects to the project's approved design system. Use its variables and shared styles, preserve theme modes, and report missing tokens instead of inventing equivalent local values.

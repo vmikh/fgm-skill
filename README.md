@@ -5,9 +5,10 @@ A short design guide for Codex when working in Figma. It covers the decisions th
 - Name layers by what they do, and give equivalent component properties the same names.
 - Keep the component API simple, with useful variants, properties, and one slot for mutually exclusive content.
 - Show complete main components without hidden layers and use the project's design system for typography, colors, and effects.
+- Own layout in main components, let text size itself, and use instances without internal layout overrides.
 - Build layouts that respond to width, longer text, and optional content, and keep the canvas orderly.
 - Keep shared data consistent and check the result on real screens.
-- Save and restore existing screens when component structures change, then verify them before marking the work Dev Ready.
+- Save and restore existing screens when component structures change, then compare every screen with an independent backup before marking the work Dev Ready.
 
 The rules are in [SKILL.md](SKILL.md). [Content consistency](references/content.md) covers repeated content and demo data. [Component preparation](references/dev-ready.md) is the checklist for preparing components for development without losing existing screen content.
 
