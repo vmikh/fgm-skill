@@ -19,6 +19,8 @@ Read the project conventions and inspect the current reference. Check the compon
 
 ## Structure and layout
 
+- **Keep the canvas orderly.** Group related work, align rows, use consistent gaps, and leave room for labels. Check variant and page bounds after changes.
+
 - Reuse components and semantic tokens. Keep instances linked and preserve theme modes. Add a reusable part when the library has a genuine gap.
 - Default to Hug for the height of content and its wrappers. Use Fill when the parent allocates the space, a minimum height when the content may grow, and Fixed only for intentional bounds such as a viewport or icon. Check narrow and wide layouts with long labels, optional content, and relevant states.
 - Give equivalent rows, controls, and states the same spacing, typography, and alignment. Keep structure stable when content or state changes.
@@ -31,5 +33,5 @@ Read [Component preparation](references/dev-ready.md) before preparing component
 ## Content and review
 
 - Use one source for repeated content. Check labels, assets, and values together. For multiple views of the same data, follow [Content consistency](references/content.md).
-- Review from the component API down to the screen. Check names, instances, tokens, data, and overflow. Verify shared changes across representative instances and visually inspect changed states.
+- Review from the component API down to the screen. Check names, instances, tokens, data, measured dimensions, and overflow. Verify shared changes across representative instances and visually inspect changed states.
 - Report what changed, what you verified, and what needs a decision. Keep project-specific rules in project documentation.

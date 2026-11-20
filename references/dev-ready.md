@@ -27,4 +27,4 @@
 
 ## Finish
 
-Apply the project's Definition of Ready. Report the families changed, verification coverage, and remaining gaps. A partial migration or unresolved token is not Dev Ready.
+Check the component arrangement, measured bounds, and spacing on the canvas. Apply the project's Definition of Ready. Report the families changed, verification coverage, and remaining gaps. A partial migration or unresolved token is not Dev Ready.
