@@ -12,14 +12,20 @@ Read the project conventions and inspect the current reference. Check the compon
 - **Name the role.** Use names such as `Dialog header`, `Title`, and `Close button`. Use a stable family name for components and describe each layer at its own level.
 - **Use one name per meaning.** Match neighboring components when the behavior matches. Use `State` for states, `Size` for scale, `Layout` for arrangement, and specific names such as `Placement` or `Tone` for other choices. Follow the library's casing and value vocabulary.
 - **Separate visibility, content, and choice.** Use `Show icon` for a toggle, `Label` for text, and `Leading icon` for a swap. Make values legible in isolation, such as `Layout=Stacked`.
-- **Expose supported choices.** Put mutually exclusive options on one axis. Give independent choices separate controls. Keep optional layers that implement states or toggles.
+- **Prefer properties to variants.** Keep variants only for differences that properties cannot express. Do not multiply variants for text, optional content, or swappable instances. Show the fullest useful component by default.
+- **Make every part controllable.** Use Boolean properties for optional layers, text properties for editable copy, and instance swaps with exposed nested properties for reusable children. Keep all layers visible in main components; turn parts off in instances through properties.
 - **Rename in place.** Check usage before changing a component API. Preserve identities and verify selected variants, text, swaps, and visibility on existing instances.
 
 ## Structure and layout
 
 - Reuse components and semantic tokens. Keep instances linked and preserve theme modes. Add a reusable part when the library has a genuine gap.
-- Choose sizing by behavior. Use Fill for parent-controlled space, Hug for content, and Fixed for explicit dimensions. Check narrow and wide layouts with long labels, optional content, and relevant states.
+- Default to Hug for the height of content and its wrappers. Use Fill when the parent allocates the space, a minimum height when the content may grow, and Fixed only for intentional bounds such as a viewport or icon. Check narrow and wide layouts with long labels, optional content, and relevant states.
 - Give equivalent rows, controls, and states the same spacing, typography, and alignment. Keep structure stable when content or state changes.
+- Bind typography, UI colors, and effects to the project's approved design system. Use its variables and shared styles, preserve theme modes, and report missing tokens instead of inventing equivalent local values.
+
+## Dev Ready
+
+Read [Component preparation](references/dev-ready.md) before preparing components for development or migrating their structure. Apply the project's Definition of Ready alongside these rules. Do not mark a family ready until its properties, tokens, and dependent screens pass review.
 
 ## Content and review
 

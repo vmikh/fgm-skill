@@ -1,0 +1,29 @@
+# Component preparation
+
+## Design the API
+
+- Keep the fewest meaningful variants. Use variants for changes in structure or appearance that text, visibility, and instance properties cannot express.
+- Start with the fullest useful component. Keep every layer visible in main components, including nested defaults. Use Boolean properties to hide optional content in instances; remove obsolete layers.
+- Expose editable text through text properties. Expose nested instances through swaps and the properties designers actually need.
+- Use the same names and values for equivalent components, layers, and properties. Match the project's vocabulary.
+- Keep instances linked. Default content and wrappers to Hug height; test long content, optional parts, and narrow and wide widths.
+
+## Use the design system
+
+- Bind all typography, UI colors, and effects to the approved design system's variables and shared styles. Verify the source collection and theme mode, not just the resolved value.
+- Reuse compatible tokens. Do not disguise a raw value as compliance by creating an unrelated local token.
+- If a required token is missing, record the gap and resolve it in the authorized design system before marking the family ready.
+- Keep image and illustration pixels intact; apply token rules to their UI containers and treatments.
+
+## Migrate safely
+
+1. Inventory the family, its dependencies, and every affected instance, including hidden and cross-page uses.
+2. Save a durable snapshot before structural changes: component identities, selected variants, property values, text and visibility, nested swaps, images, typography, colors, effects, dimensions, and layout overrides.
+3. Change one dependent family at a time. Preserve IDs where possible and record an old-to-new map when replacement is necessary.
+4. Restore each use from its saved state. Do not reset content to defaults or detach instances to conceal a migration problem.
+5. Compare the restored screens with the snapshot. Check content, assets, visibility, tokens, sizing, overflow, and representative visual states.
+6. Remove retired variants and temporary backups from the canvas only after their uses are migrated and verified. Keep the durable snapshot and migration map with the project.
+
+## Finish
+
+Apply the project's Definition of Ready. Report the families changed, verification coverage, and remaining gaps. A partial migration or unresolved token is not Dev Ready.
