@@ -2,7 +2,8 @@
 
 ## Design the API
 
-- Keep the fewest meaningful variants. Use variants for changes in structure or appearance that text, visibility, and instance properties cannot express.
+- Keep the fewest meaningful variants without adding unnecessary nesting. Prefer a clear flat component to an abstraction that only reduces the matrix.
+- Use a variant or one swappable slot for mutually exclusive parts. Independent toggles should describe valid combinations.
 - Start with the fullest useful component. Keep every layer visible in main components, including nested defaults. Use Boolean properties to hide optional content in instances; remove obsolete layers.
 - Expose editable text through text properties. Expose nested instances through swaps and the properties designers actually need.
 - Use the same names and values for equivalent components, layers, and properties. Match the project's vocabulary.

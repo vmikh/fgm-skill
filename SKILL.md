@@ -12,7 +12,8 @@ Read the project conventions and inspect the current reference. Check the compon
 - **Name the role.** Use names such as `Dialog header`, `Title`, and `Close button`. Use a stable family name for components and describe each layer at its own level.
 - **Use one name per meaning.** Match neighboring components when the behavior matches. Use `State` for states, `Size` for scale, `Layout` for arrangement, and specific names such as `Placement` or `Tone` for other choices. Follow the library's casing and value vocabulary.
 - **Separate visibility, content, and choice.** Use `Show icon` for a toggle, `Label` for text, and `Leading icon` for a swap. Make values legible in isolation, such as `Layout=Stacked`.
-- **Prefer properties to variants.** Keep variants only for differences that properties cannot express. Do not multiply variants for text, optional content, or swappable instances. Show the fullest useful component by default.
+- **Prefer a simple API.** Use properties for text, optional content, and swappable instances. Keep meaningful structural variants when they are easier to use than extra nested components. Do not add a component just to reduce the variant count.
+- **Model valid combinations.** The fullest useful component includes only parts that can coexist. Use a variant or one swappable slot for mutually exclusive content, rather than independent visibility toggles.
 - **Make every part controllable.** Use Boolean properties for optional layers, text properties for editable copy, and instance swaps with exposed nested properties for reusable children. Keep all layers visible in main components; turn parts off in instances through properties.
 - **Rename in place.** Check usage before changing a component API. Preserve identities and verify selected variants, text, swaps, and visibility on existing instances.
 

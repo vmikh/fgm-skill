@@ -3,7 +3,7 @@
 A short design guide for Codex when working in Figma. It covers the decisions that make a file easier for the next designer to use.
 
 - Name layers by what they do, and give equivalent component properties the same names.
-- Keep variant sets small and control optional content, text, and nested instances through properties.
+- Keep the component API simple, with useful variants, properties, and one slot for mutually exclusive content.
 - Show complete main components without hidden layers and use the project's design system for typography, colors, and effects.
 - Build layouts that respond to width, longer text, and optional content.
 - Keep shared data consistent and check the result on real screens.
