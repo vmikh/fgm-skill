@@ -17,6 +17,14 @@ Read the project conventions and inspect the current reference. Check the compon
 - **Make every part controllable.** Use Boolean properties for optional layers, text properties for editable copy, and instance swaps with exposed nested properties for reusable children. Keep all layers visible in main components; turn parts off in instances through properties.
 - **Rename in place.** Check usage before changing a component API. Preserve identities and verify selected variants, text, swaps, and visibility on existing instances.
 
+## Scenario canvas
+
+- **Use one horizontal row per direction.** Keep one sport or scenario family on a single row in the main board. In Drafts, use one row per exploration direction, with its alternatives and states ordered left to right.
+- **Measure the current reference.** Align screen tops and use a shared left edge for rows. Match the user's actual spacing: the Events example uses 80 px between adjacent screens and larger gaps between scenario groups. Treat those values as a measured reference, not universal UI spacing.
+- **Keep related states together.** Place a variant's states next to each other; use a larger, consistent gap before the next variant. Start each new direction below the previous row's tallest content with a clear gutter. Do not wrap a direction merely to fit the board width.
+- **Separate selected designs from exploration.** Keep the main board for the user's selected state and Drafts for existing alternatives. Preserve screen sizes, content, component links, and internal layout when organizing the canvas.
+- **Stay within the requested work.** Reuse existing headings. Add headings, annotations, wrappers, sections, components, or extra screens only on explicit request. Use meaningful layer names and verify reading order, gaps, board bounds, and absence of overlaps.
+
 ## Structure and layout
 
 - **Keep the canvas orderly.** Group related work, align rows, use consistent gaps, and leave room for labels. Check variant and page bounds after changes.
