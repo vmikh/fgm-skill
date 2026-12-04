@@ -17,6 +17,13 @@ Read the project conventions and inspect the current reference. Check the compon
 - **Make every part controllable.** Use Boolean properties for optional layers, text properties for editable copy, and instance swaps with exposed nested properties for reusable children. Keep all layers visible in main components; turn parts off in instances through properties.
 - **Rename in place.** Check usage before changing a component API. Preserve identities and verify selected variants, text, swaps, and visibility on existing instances.
 
+## Component canvas
+
+- **Auto-layout each family.** Use the component set itself as the container; group standalone components in a named Auto Layout frame.
+- **Use 20 / 40 spacing.** Default to a 20 px gap and 40 px padding on every side. Wrapped rows also use a 20 px gap. These values belong to the family container; preserve each component's internal layout.
+- **Choose the direction by content.** Stack large variants vertically, place a few compact variants horizontally, and wrap larger sets into rows. Keep related options together and preserve a meaningful reading order.
+- **Reflow after edits.** Let containers fit their content and constrain width when wrapping needs a row limit. Align neighboring families with consistent gutters and room for titles. Check for overlaps, clipping, out-of-bounds children, and stray components before finishing.
+
 ## Scenario canvas
 
 - **Use one horizontal row per direction.** Keep one sport or scenario family on a single row in the main board. In Drafts, use one row per exploration direction, with its alternatives and states ordered left to right.
@@ -34,6 +41,9 @@ Read the project conventions and inspect the current reference. Check the compon
 - **Own colors in the main component.** Select appearance through the component's declared properties and variants. Never recolor text, fills, strokes, or gradients directly in an instance. Add a reusable appearance option when needed; document explicitly approved exceptions in project rules.
 - **Let text size itself.** Use Hug height and Hug or Fill width. Fixed text width needs a layout reason; fixed text height is an exceptional choice. Limit lines and apply ellipsis to constrain copy without freezing its height.
 - Default to Hug for the height of content and its wrappers. Use Fill when the parent allocates the space, a minimum height when the content may grow, and Fixed only for intentional bounds such as a viewport or icon. Check narrow and wide layouts with long labels, optional content, and relevant states.
+- **Build it the way it will be coded.** Put every container with related children in Auto Layout instead of placing siblings by coordinates. A pinned header or footer hugs its content; a scroll area fills the space its parent allocates and clips the overflow.
+- **Pin overlays with constraints.** Position a layer absolutely only when it overlays the flow, such as a sheet, backdrop, keyboard, bottom bar, or a button floating over a scrolling row. Set its constraints by meaning: a backdrop stretches with the screen, a sheet stretches from its top offset to the bottom edge, a keyboard or bottom bar sticks to the bottom, a floating button sticks to its edge. Do not leave the default left and top constraints.
+- **Verify reflow.** After changing content, a component size, or a variant, check that every parent resized with it. Resize the screen frame once to confirm that pinned layers follow its edges, then restore the size.
 - Give equivalent rows, controls, and states the same spacing, typography, and alignment. Keep structure stable when content or state changes.
 - Bind typography, UI colors, and effects to the project's approved design system. Use its variables and shared styles, preserve theme modes, and report missing tokens instead of inventing equivalent local values.
 

@@ -8,6 +8,8 @@ A short design guide for Codex when working in Figma. It covers the decisions th
 - Own layout in main components, let text size itself, and use instances without internal layout overrides.
 - Own colors in main components too. Choose a component option instead of recoloring an instance; keep approved exceptions in project guidance.
 - Build layouts that respond to width, longer text, and optional content, and keep the canvas orderly.
+- Lay out screens the way they will be coded: Auto Layout containers, Hug by default, Fill for allocated space, and constraints that pin overlays to the right edges.
+- Arrange component families in Auto Layout with 20 px gaps and 40 px padding. Choose columns, rows, or wrapping to suit the content, then keep neighboring families aligned as they grow.
 - Keep shared data consistent and check the result on real screens.
 - Save and restore existing screens when component structures change, then compare every screen with an independent backup before marking the work Dev Ready.
 
